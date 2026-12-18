@@ -97,3 +97,15 @@
 .reward-screen h1{margin-top:8px;margin-bottom:8px}
 .reward-relic{margin-top:14px}
 .catalog-grid .card-name{font-size:26px;line-height:28px}
+
+/* Strip dense explanatory microtext for clearer table and title thumbnails. */
+.card-rule,
+.combo-caption small,
+.combo-box p,
+.lane-drop,
+.table-footer,
+.outside-footer .event-log,
+.rival-identity p,
+.keyboard-note,
+.hint-button kbd,
+.hero-copy>p{display:none}
