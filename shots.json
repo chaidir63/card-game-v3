@@ -1,0 +1,6 @@
+[
+  { "name": "1-table.jpg", "query": "?seed=sunrise-16" },
+  { "name": "2-title.jpg", "query": "?screen=title&seed=sunrise-16" },
+  { "name": "3-delivered.jpg", "query": "?screen=win&seed=sunrise-16" },
+  { "name": "4-return.jpg", "query": "?screen=loss&seed=sunrise-16" }
+]
