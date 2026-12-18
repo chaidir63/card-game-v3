@@ -36,3 +36,64 @@
 /* The final boss gets two fully readable, separately aimable banner rows. */
 .boss-table .delivery-lanes{margin-top:8px}
 @media(prefers-reduced-motion:reduce){.incoming.lethal{animation:none}}
+
+/* Full-width suit badges and two-line names remain prominent in small previews. */
+.player-row{grid-template-columns:150px minmax(0,1fr) 140px;gap:12px;height:284px}
+.hand{height:284px;gap:10px}
+.hand .card{flex:1 1 0;min-width:0;width:0;max-width:194px}
+.turn-panel{padding-left:4px}
+.end-turn{padding-left:6px;padding-right:6px}
+.card{
+  height:272px;padding:7px;row-gap:2px;
+  grid-template-rows:34px 46px 64px 48px 34px 16px;
+  --badge:var(--suit);--badge-ink:#fff;
+}
+.card[data-suit="lantern"]{--badge:#ffb51b;--badge-ink:#492300}
+.card[data-suit="kite"]{--badge:#007a70}
+.card[data-suit="parcel"]{--badge:#c82759}
+.card[data-suit="moon"]{--badge:#6540c4}
+.card .suit-label{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  margin:0;border-radius:6px;background:var(--badge);color:var(--badge-ink);
+  font-size:22px;font-weight:900;line-height:1;letter-spacing:0;
+  box-shadow:inset 0 -2px 0 #0002;
+}
+.card .suit-icon{font-size:29px;line-height:1;flex-shrink:0}
+.card-top{display:grid;grid-template-columns:30px minmax(0,1fr) 30px;gap:4px;align-items:center}
+.card .cost{margin:0;padding:3px 2px;min-width:0;background:var(--badge);color:var(--badge-ink);text-shadow:none}
+.card .power{min-width:0}
+.card-art{height:46px;min-width:0;margin:0}
+.card-name{
+  display:flex;align-items:center;justify-content:center;
+  font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:900;
+  line-height:29px;letter-spacing:-.6px;white-space:normal;color:#20233d;
+}
+.card .keyword-list{flex-wrap:wrap;align-content:center;gap:1px 5px;background:var(--badge);color:var(--badge-ink)}
+.card .keyword-list strong{font-size:20px;line-height:22px;letter-spacing:0;white-space:nowrap}
+.card .keyword-list:has(strong:nth-child(2)) strong{font-size:15px;line-height:15px;letter-spacing:-.25px}
+.card .card-rule{font-size:10px;line-height:11px;color:#62533e}
+.card-bottom{letter-spacing:.4px}
+/* Keep text crisp even when energy is low; the muted cost still signals it. */
+.card.unaffordable .cost{background:#a99587;color:#fff}
+.card.unaffordable:after{display:none}
+.hand .card-name{font-size:32px;line-height:32px}
+.hand[data-count="6"] .card-name{font-size:26px;line-height:28px}
+.hand[data-count="7"] .card{padding-left:5px;padding-right:5px}
+.hand[data-count="7"] .card-name{font-size:23px;line-height:26px;letter-spacing:-.65px}
+.hand[data-count="7"] .suit-label{font-size:18px;gap:3px}
+.hand[data-count="7"] .suit-icon{font-size:24px}
+.hand[data-count="7"] .keyword-list strong{font-size:18px}
+.hand[data-count="7"] .keyword-list:has(strong:nth-child(2)) strong{font-size:12px;line-height:14px}
+.hand[data-count="7"] .card-rule{font-size:9px;line-height:10px}
+.reward-cards{height:338px;margin-top:16px}
+.reward-option .card{width:248px;height:304px;grid-template-rows:36px 72px 68px 48px 32px 18px}
+.reward-option .card-top{grid-template-columns:36px minmax(0,1fr) 36px}
+.reward-option .card-art{height:72px}
+.reward-option .card-name{font-size:32px;line-height:33px}
+.reward-option .suit-label{font-size:25px}
+.reward-option .suit-icon{font-size:32px}
+.reward-option .keyword-list:has(strong:nth-child(2)) strong{font-size:16px;line-height:18px}
+.reward-topline{margin-bottom:12px}
+.reward-screen h1{margin-top:8px;margin-bottom:8px}
+.reward-relic{margin-top:14px}
+.catalog-grid .card-name{font-size:26px;line-height:28px}
